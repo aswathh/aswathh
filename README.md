@@ -1,17 +1,31 @@
 <div align="center">
 
-<img src="assets/dashboard.svg" alt="Aswath Kumar - AI Engineer dashboard" width="100%"/> 
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=3000&pause=1200&color=5EEAD4&center=true&vCenter=true&width=500&height=30&lines=%40aswathh" alt="handle" />
 <br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=FF7A3D&center=true&vCenter=true&width=900&height=50&lines=AI+Engineer+%7C+Model+Optimization+%26+LLM+Inference;OpenVINO+%C2%B7+vLLM+%C2%B7+RAG+%C2%B7+GraphRAG+%C2%B7+Agentic+Systems;Ship+it.+Measure+it.+Optimize+it." alt="tagline" />
-
+<img src="https://images.weserv.nl/?url=github.com/aswathh.png&w=140&h=140&fit=cover&mask=circle" width="120" alt="Aswath Kumar"/>
 <br/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0%3A042F2E%2C55%3A0F766E%2C100%3A1D4ED8&height=230&text=Aswath%20Kumar&fontSize=62&fontColor=CCFBF1&fontAlignY=42&desc=Ship%20it.%20Measure%20it.%20Optimize%20it.&descSize=22&descAlignY=68&animation=fadeIn&stroke=14B8A6&strokeWidth=3" width="100%" alt="Aswath Kumar"/>
 
-<img src="https://img.shields.io/badge/AI%20Engineer-AI%20CoE%20Labs%20%7C%20TCS%20Kochi-FF7A3D?style=for-the-badge&labelColor=232325" alt="role"/>
-<img src="https://img.shields.io/badge/Anthropic-MCP%20Certified-FF4D8D?style=for-the-badge&labelColor=232325" alt="cert"/>
-<a href="https://www.linkedin.com/in/aswath-kumar-aba077225"><img src="https://img.shields.io/badge/LinkedIn-Connect-D946EF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=232325" alt="LinkedIn"/></a>
-<img src="https://komarev.com/ghpvc/?username=aswathh&label=Profile%20Views&color=FF4D8D&style=for-the-badge&labelColor=232325" alt="views"/>
+<img src="https://img.shields.io/badge/OpenVINO-0B2A28?style=flat&labelColor=0B2A28&color=14B8A6&logo=intel&logoColor=white"/>
+<img src="https://img.shields.io/badge/vLLM-0B2A28?style=flat&labelColor=0B2A28&color=14B8A6"/>
+<img src="https://img.shields.io/badge/LangGraph-0B2A28?style=flat&labelColor=0B2A28&color=14B8A6"/>
+<img src="https://img.shields.io/badge/MCP-0B2A28?style=flat&labelColor=0B2A28&color=14B8A6"/>
+<img src="https://img.shields.io/badge/GraphRAG-0B2A28?style=flat&labelColor=0B2A28&color=14B8A6"/>
+<img src="https://img.shields.io/badge/Python-0B2A28?style=flat&labelColor=0B2A28&color=14B8A6&logo=python&logoColor=white"/>
+
+<br/><br/>
+
+# Aswath Kumar
+
+<hr/>
+
+**AI Engineer | Model Optimization & LLM Inference**
+
+AI CoE Labs, TCS Kochi · Anthropic MCP certified (Foundation & Advanced)
+
+<a href="https://www.linkedin.com/in/aswath-kumar-aba077225"><img src="https://img.shields.io/badge/LinkedIn-Connect-14B8A6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B2A28"/></a>
+<a href="https://github.com/aswathh?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-2DD4BF?style=for-the-badge&logo=github&logoColor=white&labelColor=0B2A28"/></a>
+<img src="https://komarev.com/ghpvc/?username=aswathh&label=Profile%20Views&color=14B8A6&style=for-the-badge&labelColor=0B2A28"/>
 
 </div>
 
@@ -45,8 +59,8 @@ flowchart LR
     D --> E[Deploy<br/>CPU / GPU / ASIC]
     D -.->|iterate| C
 
-    classDef s fill:#232325,stroke:#FF7A3D,color:#fff,stroke-width:2px;
-    classDef e fill:#FF4D8D,stroke:#D946EF,color:#fff,stroke-width:2px;
+    classDef s fill:#0B2A28,stroke:#14B8A6,color:#fff,stroke-width:2px;
+    classDef e fill:#2DD4BF,stroke:#38BDF8,color:#fff,stroke-width:2px;
     class A,B,C,D s;
     class E e;
 ```
@@ -71,22 +85,22 @@ flowchart LR
 
 **Model Optimization & Inference**
 <br/><br/>
-<img src="https://img.shields.io/badge/OpenVINO-FF7A3D?style=flat-square&logo=intel&logoColor=white&labelColor=232325"/>
-<img src="https://img.shields.io/badge/vLLM-FF4D8D?style=flat-square&labelColor=232325"/>
-<img src="https://img.shields.io/badge/NNCF-FF9F43?style=flat-square&labelColor=232325"/>
-<img src="https://img.shields.io/badge/INT8%20Quantization-D946EF?style=flat-square&labelColor=232325"/>
-<img src="https://img.shields.io/badge/ONNX-FF7A5C?style=flat-square&logo=onnx&logoColor=white&labelColor=232325"/>
+<img src="https://img.shields.io/badge/OpenVINO-14B8A6?style=flat-square&logo=intel&logoColor=white&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/vLLM-2DD4BF?style=flat-square&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/NNCF-5EEAD4?style=flat-square&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/INT8%20Quantization-38BDF8?style=flat-square&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/ONNX-99F6E4?style=flat-square&logo=onnx&logoColor=white&labelColor=0B2A28"/>
 
 </td>
 <td valign="top" width="50%">
 
 **GenAI / Agentic AI**
 <br/><br/>
-<img src="https://img.shields.io/badge/LangChain-FF7A3D?style=flat-square&logo=langchain&logoColor=white&labelColor=232325"/>
-<img src="https://img.shields.io/badge/LangGraph-FF4D8D?style=flat-square&labelColor=232325"/>
-<img src="https://img.shields.io/badge/LlamaIndex-FF9F43?style=flat-square&labelColor=232325"/>
-<img src="https://img.shields.io/badge/CrewAI-D946EF?style=flat-square&labelColor=232325"/>
-<img src="https://img.shields.io/badge/MCP%20(FastMCP)-FF7A5C?style=flat-square&labelColor=232325"/>
+<img src="https://img.shields.io/badge/LangChain-14B8A6?style=flat-square&logo=langchain&logoColor=white&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/LangGraph-2DD4BF?style=flat-square&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/LlamaIndex-5EEAD4?style=flat-square&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/CrewAI-38BDF8?style=flat-square&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/MCP%20(FastMCP)-99F6E4?style=flat-square&labelColor=0B2A28"/>
 
 </td>
 </tr>
@@ -95,20 +109,20 @@ flowchart LR
 
 **Fine-Tuning & Models**
 <br/><br/>
-<img src="https://img.shields.io/badge/LoRA%20%2F%20QLoRA-FF7A3D?style=flat-square&labelColor=232325"/>
-<img src="https://img.shields.io/badge/PEFT-FF4D8D?style=flat-square&labelColor=232325"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FF9F43?style=flat-square&logo=huggingface&logoColor=white&labelColor=232325"/>
-<img src="https://img.shields.io/badge/LLM--as--a--Judge-D946EF?style=flat-square&labelColor=232325"/>
+<img src="https://img.shields.io/badge/LoRA%20%2F%20QLoRA-14B8A6?style=flat-square&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/PEFT-2DD4BF?style=flat-square&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-5EEAD4?style=flat-square&logo=huggingface&logoColor=white&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/LLM--as--a--Judge-38BDF8?style=flat-square&labelColor=0B2A28"/>
 
 </td>
 <td valign="top" width="50%">
 
 **Vector DB & Knowledge Graphs**
 <br/><br/>
-<img src="https://img.shields.io/badge/FAISS-FF7A3D?style=flat-square&labelColor=232325"/>
-<img src="https://img.shields.io/badge/ChromaDB-FF4D8D?style=flat-square&labelColor=232325"/>
-<img src="https://img.shields.io/badge/Pinecone-FF9F43?style=flat-square&labelColor=232325"/>
-<img src="https://img.shields.io/badge/Neo4j-D946EF?style=flat-square&logo=neo4j&logoColor=white&labelColor=232325"/>
+<img src="https://img.shields.io/badge/FAISS-14B8A6?style=flat-square&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/ChromaDB-2DD4BF?style=flat-square&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/Pinecone-5EEAD4?style=flat-square&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/Neo4j-38BDF8?style=flat-square&logo=neo4j&logoColor=white&labelColor=0B2A28"/>
 
 </td>
 </tr>
@@ -117,20 +131,20 @@ flowchart LR
 
 **Backend & MLOps**
 <br/><br/>
-<img src="https://img.shields.io/badge/FastAPI-FF7A3D?style=flat-square&logo=fastapi&logoColor=white&labelColor=232325"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4D8D?style=flat-square&logo=streamlit&logoColor=white&labelColor=232325"/>
-<img src="https://img.shields.io/badge/MLflow-FF9F43?style=flat-square&logo=mlflow&logoColor=white&labelColor=232325"/>
-<img src="https://img.shields.io/badge/DVC-D946EF?style=flat-square&logo=dvc&logoColor=white&labelColor=232325"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-FF7A5C?style=flat-square&logo=githubactions&logoColor=white&labelColor=232325"/>
+<img src="https://img.shields.io/badge/FastAPI-14B8A6?style=flat-square&logo=fastapi&logoColor=white&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/Streamlit-2DD4BF?style=flat-square&logo=streamlit&logoColor=white&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/MLflow-5EEAD4?style=flat-square&logo=mlflow&logoColor=white&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/DVC-38BDF8?style=flat-square&logo=dvc&logoColor=white&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-99F6E4?style=flat-square&logo=githubactions&logoColor=white&labelColor=0B2A28"/>
 
 </td>
 <td valign="top" width="50%">
 
 **Cloud & Automation**
 <br/><br/>
-<img src="https://img.shields.io/badge/AWS%20Bedrock-FF7A3D?style=flat-square&logo=amazon-aws&logoColor=white&labelColor=232325"/>
-<img src="https://img.shields.io/badge/SageMaker-FF4D8D?style=flat-square&logo=amazon-aws&logoColor=white&labelColor=232325"/>
-<img src="https://img.shields.io/badge/n8n-FF9F43?style=flat-square&logo=n8n&logoColor=white&labelColor=232325"/>
+<img src="https://img.shields.io/badge/AWS%20Bedrock-14B8A6?style=flat-square&logo=amazon-aws&logoColor=white&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/SageMaker-2DD4BF?style=flat-square&logo=amazon-aws&logoColor=white&labelColor=0B2A28"/>
+<img src="https://img.shields.io/badge/n8n-5EEAD4?style=flat-square&logo=n8n&logoColor=white&labelColor=0B2A28"/>
 
 </td>
 </tr>
@@ -144,7 +158,7 @@ flowchart LR
 - 🎖️ **Anthropic Model Context Protocol (MCP) - Advanced**
 - 🎓 **B.E. Computer Science and Engineering**, Rajalakshmi Institute of Technology, Chennai (2023, CGPA 8.33)
 
-## 🔥 Featured Projects
+## 🚀 Featured Projects
 
 <div align="center">
 
@@ -246,7 +260,7 @@ CNN classifier with an end-to-end MLOps pipeline: DVC versioning and MLflow trac
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=aswathh&background=232325&border=FF7A3D&ring=FF4D8D&fire=FF9F43&currStreakNum=FF9F43&sideNums=FFFFFF&currStreakLabel=FF4D8D&sideLabels=8D8D94&dates=8D8D94&hide_border=true" height="165"/>
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=aswathh&background=0B2A28&border=14B8A6&ring=2DD4BF&fire=5EEAD4&currStreakNum=5EEAD4&sideNums=CCFBF1&currStreakLabel=2DD4BF&sideLabels=7FB3AE&dates=7FB3AE&hide_border=true" height="165"/>
 
 </div>
 
@@ -263,14 +277,14 @@ CNN classifier with an end-to-end MLOps pipeline: DVC versioning and MLflow trac
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/aswath-kumar-aba077225"><img src="https://img.shields.io/badge/LinkedIn-FF7A3D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=232325"/></a>
+<a href="https://www.linkedin.com/in/aswath-kumar-aba077225"><img src="https://img.shields.io/badge/LinkedIn-14B8A6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B2A28"/></a>
 
 <br/><br/>
 
-<i>🔥 Optimizing models, building agents, one pipeline at a time.</i>
+<i>🚀 Optimizing models, building agents, one pipeline at a time.</i>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1500&color=FF4D8D&center=true&vCenter=true&width=900&height=50&lines=Let%27s+build+something+great+together+%F0%9F%9A%80;Open+to+collaborate+on+AI+%26+optimization" alt="footer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1500&color=2DD4BF&center=true&vCenter=true&width=900&height=50&lines=Let%27s+build+something+great+together+%F0%9F%9A%80;Open+to+collaborate+on+AI+%26+optimization" alt="footer" />
 
 </div>
