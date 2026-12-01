@@ -1,25 +1,27 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&customColorList=0%3A0369A1,50%3A0EA5E9,100%3A2DD4BF&height=170&section=header&text=Aswath%20Kumar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+<br/>
 <a href="https://github.com/aswathh">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=46&duration=2500&pause=2000&color=FFD700&background=7F1D1D&center=true&vCenter=true&width=900&height=100&lines=Aswath+Kumar" alt="Aswath Kumar" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=46&duration=2500&pause=2000&color=CCFBF1&background=0C4A6E&center=true&vCenter=true&width=900&height=100&lines=Aswath+Kumar" alt="Aswath Kumar" />
 </a>
 <br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=FFFFFF&background=EA580C&center=true&vCenter=true&width=900&height=56&lines=AI+Engineer+%7C+Model+Optimization+%26+LLM+Inference+%F0%9F%94%A5;OpenVINO+%C2%B7+vLLM+%C2%B7+RAG+%C2%B7+GraphRAG+%C2%B7+Agentic+Systems+%F0%9F%A4%96;Making+AI+faster%2C+smaller+and+production-ready+%F0%9F%9A%80" alt="tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=FFFFFF&background=0EA5E9&center=true&vCenter=true&width=900&height=56&lines=AI+Engineer+%7C+Model+Optimization+%26+LLM+Inference+%F0%9F%94%A5;OpenVINO+%C2%B7+vLLM+%C2%B7+RAG+%C2%B7+GraphRAG+%C2%B7+Agentic+Systems+%F0%9F%A4%96;Making+AI+faster%2C+smaller+and+production-ready+%F0%9F%9A%80" alt="tagline" />
 <br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=4000&pause=1000&color=450A0A&background=FBBF24&center=true&vCenter=true&width=900&height=36&lines=AI+CoE+Labs+%C2%B7+TCS+Kochi+%C2%B7+Anthropic+MCP+Certified+(Foundation+%26+Advanced)" alt="strip" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/AI%20Engineer-AI%20CoE%20Labs%20%7C%20TCS%20Kochi-EA580C?style=for-the-badge&labelColor=7F1D1D" alt="role"/>
-<img src="https://img.shields.io/badge/Focus-Model%20Optimization%20%7C%20LLM%20Inference-FBBF24?style=for-the-badge&labelColor=7F1D1D" alt="focus"/>
-<img src="https://img.shields.io/badge/Anthropic-MCP%20Certified-DC2626?style=for-the-badge&labelColor=7F1D1D" alt="cert"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=4000&pause=1000&color=082F49&background=5EEAD4&center=true&vCenter=true&width=900&height=36&lines=AI+CoE+Labs+%C2%B7+TCS+Kochi+%C2%B7+Anthropic+MCP+Certified+(Foundation+%26+Advanced)" alt="strip" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/aswath-kumar-aba077225"><img src="https://img.shields.io/badge/LinkedIn-Connect-EA580C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=7F1D1D" alt="LinkedIn"/></a>
-<a href="https://github.com/aswathh?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-DC2626?style=for-the-badge&logo=github&logoColor=white&labelColor=7F1D1D" alt="Repos"/></a>
-<img src="https://komarev.com/ghpvc/?username=aswathh&label=Profile%20Views&color=EA580C&style=for-the-badge" alt="profile views"/>
-<img src="https://img.shields.io/github/followers/aswathh?label=Followers&style=for-the-badge&color=FBBF24&labelColor=7F1D1D" alt="followers"/>
+<img src="https://img.shields.io/badge/AI%20Engineer-AI%20CoE%20Labs%20%7C%20TCS%20Kochi-0EA5E9?style=for-the-badge&labelColor=0C4A6E" alt="role"/>
+<img src="https://img.shields.io/badge/Focus-Model%20Optimization%20%7C%20LLM%20Inference-5EEAD4?style=for-the-badge&labelColor=0C4A6E" alt="focus"/>
+<img src="https://img.shields.io/badge/Anthropic-MCP%20Certified-0284C7?style=for-the-badge&labelColor=0C4A6E" alt="cert"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/aswath-kumar-aba077225"><img src="https://img.shields.io/badge/LinkedIn-Connect-0EA5E9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0C4A6E" alt="LinkedIn"/></a>
+<a href="https://github.com/aswathh?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0284C7?style=for-the-badge&logo=github&logoColor=white&labelColor=0C4A6E" alt="Repos"/></a>
+<img src="https://komarev.com/ghpvc/?username=aswathh&label=Profile%20Views&color=0EA5E9&style=for-the-badge" alt="profile views"/>
+<img src="https://img.shields.io/github/followers/aswathh?label=Followers&style=for-the-badge&color=5EEAD4&labelColor=0C4A6E" alt="followers"/>
 
 </div>
 
@@ -43,7 +45,7 @@ class AswathKumar:
 
 <hr/>
 
-## 🔥 What I Do at TCS
+## 🌊 What I Do at TCS
 
 At **AI CoE Labs, TCS Kochi**, I optimize AI workloads for high-performance, cost-effective inference across **CPU, GPU and ASIC** platforms for a multinational semiconductor client, covering Generative AI, Computer Vision and NLP models.
 
@@ -55,8 +57,8 @@ flowchart LR
     D --> E[Deploy<br/>CPU / GPU / ASIC]
     D -.->|iterate| C
 
-    classDef s fill:#B91C1C,stroke:#450A0A,color:#fff,stroke-width:2px;
-    classDef e fill:#FBBF24,stroke:#450A0A,color:#000,stroke-width:2px;
+    classDef s fill:#0369A1,stroke:#082F49,color:#fff,stroke-width:2px;
+    classDef e fill:#5EEAD4,stroke:#082F49,color:#000,stroke-width:2px;
     class A,B,C,D s;
     class E e;
 ```
@@ -85,24 +87,24 @@ flowchart LR
 
 **Model Optimization & Inference**
 <br/><br/>
-<img src="https://img.shields.io/badge/OpenVINO-EA580C?style=for-the-badge&logo=intel&logoColor=white&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/vLLM-DC2626?style=for-the-badge&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/NNCF-F97316?style=for-the-badge&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/INT8%20Quantization-FBBF24?style=for-the-badge&labelColor=450A0A&logoColor=black" height="28"/>
-<img src="https://img.shields.io/badge/ONNX-B91C1C?style=for-the-badge&logo=onnx&logoColor=white&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/Benchmarking-F59E0B?style=for-the-badge&labelColor=450A0A" height="28"/>
+<img src="https://img.shields.io/badge/OpenVINO-0EA5E9?style=for-the-badge&logo=intel&logoColor=white&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/vLLM-0284C7?style=for-the-badge&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/NNCF-38BDF8?style=for-the-badge&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/INT8%20Quantization-5EEAD4?style=for-the-badge&labelColor=082F49&logoColor=black" height="28"/>
+<img src="https://img.shields.io/badge/ONNX-0369A1?style=for-the-badge&logo=onnx&logoColor=white&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/Benchmarking-2DD4BF?style=for-the-badge&labelColor=082F49" height="28"/>
 
 </td>
 <td valign="top" width="50%">
 
 **GenAI / Agentic AI**
 <br/><br/>
-<img src="https://img.shields.io/badge/LangChain-EA580C?style=for-the-badge&logo=langchain&logoColor=white&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/LangGraph-DC2626?style=for-the-badge&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/LlamaIndex-F97316?style=for-the-badge&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/CrewAI-B91C1C?style=for-the-badge&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/MCP%20(FastMCP)-FBBF24?style=for-the-badge&labelColor=450A0A&logoColor=black" height="28"/>
-<img src="https://img.shields.io/badge/RAG%20%7C%20GraphRAG-F59E0B?style=for-the-badge&labelColor=450A0A" height="28"/>
+<img src="https://img.shields.io/badge/LangChain-0EA5E9?style=for-the-badge&logo=langchain&logoColor=white&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/LangGraph-0284C7?style=for-the-badge&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/LlamaIndex-38BDF8?style=for-the-badge&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/CrewAI-0369A1?style=for-the-badge&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/MCP%20(FastMCP)-5EEAD4?style=for-the-badge&labelColor=082F49&logoColor=black" height="28"/>
+<img src="https://img.shields.io/badge/RAG%20%7C%20GraphRAG-2DD4BF?style=for-the-badge&labelColor=082F49" height="28"/>
 
 </td>
 </tr>
@@ -111,21 +113,21 @@ flowchart LR
 
 **Fine-Tuning & Models**
 <br/><br/>
-<img src="https://img.shields.io/badge/LoRA%20%2F%20QLoRA-EA580C?style=for-the-badge&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/PEFT-DC2626?style=for-the-badge&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FBBF24?style=for-the-badge&logo=huggingface&logoColor=black&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/PyTorch-F97316?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/LLM--as--a--Judge-B91C1C?style=for-the-badge&labelColor=450A0A" height="28"/>
+<img src="https://img.shields.io/badge/LoRA%20%2F%20QLoRA-0EA5E9?style=for-the-badge&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/PEFT-0284C7?style=for-the-badge&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-5EEAD4?style=for-the-badge&logo=huggingface&logoColor=black&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/PyTorch-38BDF8?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/LLM--as--a--Judge-0369A1?style=for-the-badge&labelColor=082F49" height="28"/>
 
 </td>
 <td valign="top" width="50%">
 
 **Vector DB & Knowledge Graphs**
 <br/><br/>
-<img src="https://img.shields.io/badge/FAISS-EA580C?style=for-the-badge&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/ChromaDB-DC2626?style=for-the-badge&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/Pinecone-F97316?style=for-the-badge&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/Neo4j-FBBF24?style=for-the-badge&logo=neo4j&logoColor=black&labelColor=450A0A" height="28"/>
+<img src="https://img.shields.io/badge/FAISS-0EA5E9?style=for-the-badge&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/ChromaDB-0284C7?style=for-the-badge&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/Pinecone-38BDF8?style=for-the-badge&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/Neo4j-5EEAD4?style=for-the-badge&logo=neo4j&logoColor=black&labelColor=082F49" height="28"/>
 
 </td>
 </tr>
@@ -134,21 +136,21 @@ flowchart LR
 
 **Backend & MLOps**
 <br/><br/>
-<img src="https://img.shields.io/badge/FastAPI-EA580C?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/Streamlit-DC2626?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/MLflow-F97316?style=for-the-badge&logo=mlflow&logoColor=white&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/DVC-FBBF24?style=for-the-badge&logo=dvc&logoColor=black&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-B91C1C?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=450A0A" height="28"/>
+<img src="https://img.shields.io/badge/FastAPI-0EA5E9?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/Streamlit-0284C7?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/MLflow-38BDF8?style=for-the-badge&logo=mlflow&logoColor=white&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/DVC-5EEAD4?style=for-the-badge&logo=dvc&logoColor=black&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-0369A1?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=082F49" height="28"/>
 
 </td>
 <td valign="top" width="50%">
 
 **Cloud & Automation**
 <br/><br/>
-<img src="https://img.shields.io/badge/AWS%20Bedrock-EA580C?style=for-the-badge&logo=amazon-aws&logoColor=white&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/SageMaker-DC2626?style=for-the-badge&logo=amazon-aws&logoColor=white&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/n8n-F97316?style=for-the-badge&logo=n8n&logoColor=white&labelColor=450A0A" height="28"/>
-<img src="https://img.shields.io/badge/SCCM%20%7C%20Intune%20%7C%20PSADT-FBBF24?style=for-the-badge&labelColor=450A0A&logoColor=black" height="28"/>
+<img src="https://img.shields.io/badge/AWS%20Bedrock-0EA5E9?style=for-the-badge&logo=amazon-aws&logoColor=white&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/SageMaker-0284C7?style=for-the-badge&logo=amazon-aws&logoColor=white&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/n8n-38BDF8?style=for-the-badge&logo=n8n&logoColor=white&labelColor=082F49" height="28"/>
+<img src="https://img.shields.io/badge/SCCM%20%7C%20Intune%20%7C%20PSADT-5EEAD4?style=for-the-badge&labelColor=082F49&logoColor=black" height="28"/>
 
 </td>
 </tr>
@@ -166,7 +168,7 @@ flowchart LR
 
 <hr/>
 
-## 🔥 Featured Projects
+## 🌊 Featured Projects
 
 <div align="center">
 
@@ -278,8 +280,8 @@ flowchart LR
     B --> C[AI Engineer<br/>AI CoE Labs, TCS Kochi]
     C --> D[Next: Senior AI Engineer<br/>Optimization · GenAI · Agents]
 
-    classDef p fill:#7F1D1D,stroke:#F97316,color:#fff,stroke-width:2px;
-    classDef n fill:#FBBF24,stroke:#450A0A,color:#000,stroke-width:2px;
+    classDef p fill:#0C4A6E,stroke:#38BDF8,color:#fff,stroke-width:2px;
+    classDef n fill:#5EEAD4,stroke:#082F49,color:#000,stroke-width:2px;
     class A,B,C p;
     class D n;
 ```
@@ -290,7 +292,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=aswathh&background=1A0500&border=EA580C&ring=F97316&fire=DC2626&currStreakNum=FBBF24&sideNums=FDBA74&currStreakLabel=FBBF24&sideLabels=F97316&dates=A8A29E&hide_border=true" height="165"/>
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=aswathh&background=020617&border=0EA5E9&ring=38BDF8&fire=0284C7&currStreakNum=5EEAD4&sideNums=7DD3FC&currStreakLabel=5EEAD4&sideLabels=38BDF8&dates=A8A29E&hide_border=true" height="165"/>
 
 </div>
 
@@ -312,19 +314,21 @@ flowchart LR
 <div align="center">
 
 <a href="https://www.linkedin.com/in/aswath-kumar-aba077225" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-EA580C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=7F1D1D"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0EA5E9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0C4A6E"/>
 </a>
 
 <br/><br/>
 
-<i>🔥 From Application Packaging to AI Engineering: optimizing models, building agents, one pipeline at a time.</i>
+<i>🌊 From Application Packaging to AI Engineering: optimizing models, building agents, one pipeline at a time.</i>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=4000&pause=1000&color=450A0A&background=FBBF24&center=true&vCenter=true&width=900&height=36&lines=Thanks+for+visiting+%E2%9C%A8" alt="strip" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=4000&pause=1000&color=082F49&background=5EEAD4&center=true&vCenter=true&width=900&height=36&lines=Thanks+for+visiting+%E2%9C%A8" alt="strip" />
 <br/>
 <a href="https://github.com/aswathh">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1500&color=FFD700&background=7F1D1D&center=true&vCenter=true&width=900&height=70&lines=Let%27s+build+something+great+together+%F0%9F%9A%80;Open+to+collaborate+on+AI+%26+optimization" alt="footer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1500&color=CCFBF1&background=0C4A6E&center=true&vCenter=true&width=900&height=70&lines=Let%27s+build+something+great+together+%F0%9F%9A%80;Open+to+collaborate+on+AI+%26+optimization" alt="footer" />
 </a>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&customColorList=0%3A0369A1,50%3A0EA5E9,100%3A2DD4BF&height=120&section=footer" width="100%"/>
