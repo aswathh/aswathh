@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/dashboard.svg" alt="Aswath Kumar - AI Engineer dashboard" width="100%"/>
+<img src="assets/dashboard.svg" alt="Aswath Kumar - AI Engineer dashboard" width="100%"/> 
 
 <br/>
 
