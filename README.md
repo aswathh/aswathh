@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&customColorList=0%3A7F1D1D%2C50%3AEA580C%2C100%3AFBBF24&height=170&section=header&text=Aswath%20Kumar&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&customColorList=0%3A7F1D1D,50%3AEA580C,100%3AFBBF24&height=180&section=header&text=Aswath%20Kumar&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Engineer%20%7C%20Model%20Optimization%20%26%20LLM%20Inference&descSize=18&descAlignY=60" width="100%"/>
 <br/>
 <a href="https://github.com/aswathh">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=46&duration=2500&pause=2000&color=FFD700&background=7F1D1D&center=true&vCenter=true&width=900&height=100&lines=Aswath+Kumar" alt="Aswath Kumar" />
@@ -43,7 +43,7 @@ class AswathKumar:
 > [!TIP]
 > I bring an **enterprise delivery mindset** (packaging, deployment, reliability) to **AI engineering**, so models are not just accurate, they are fast, lean and production-ready.
 
-<hr/>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0%3A7F1D1D,50%3AEA580C,100%3AFBBF24&height=4" width="100%"/></p>
 
 ## 🔥 What I Do at TCS
 
@@ -71,7 +71,7 @@ flowchart LR
 - 🛠️ Build and maintain the hardware and software environment that lets the client run and validate AI models for their customers.
 - 🤝 Built an automated AI workflow (**Streamlit + Pydantic + LangGraph**) that turns a company name into a structured AI partnership profile, using internal knowledge sources first and falling back to web search.
 
-<hr/>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0%3A7F1D1D,50%3AEA580C,100%3AFBBF24&height=4" width="100%"/></p>
 
 ## 🛠️ Tech Arsenal
 
@@ -158,7 +158,7 @@ flowchart LR
 
 </div>
 
-<hr/>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0%3A7F1D1D,50%3AEA580C,100%3AFBBF24&height=4" width="100%"/></p>
 
 ## 🏅 Certifications & Education
 
@@ -166,7 +166,7 @@ flowchart LR
 - 🎖️ **Anthropic Model Context Protocol (MCP) - Advanced**
 - 🎓 **B.E. Computer Science and Engineering**, Rajalakshmi Institute of Technology, Chennai (2023, CGPA 8.33)
 
-<hr/>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0%3A7F1D1D,50%3AEA580C,100%3AFBBF24&height=4" width="100%"/></p>
 
 ## 🔥 Featured Projects
 
@@ -261,7 +261,7 @@ CNN classification with an end-to-end MLOps pipeline: YAML-configured stages, DV
 📁 <a href="https://github.com/aswathh?tab=repositories"><b>View all repositories →</b></a>
 </p>
 
-<hr/>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0%3A7F1D1D,50%3AEA580C,100%3AFBBF24&height=4" width="100%"/></p>
 
 ## 📖 Guides & Experiments
 
@@ -270,7 +270,7 @@ CNN classification with an end-to-end MLOps pipeline: YAML-configured stages, DV
 - ⚡ Benchmarked **vLLM vs Hugging Face Transformers** inference; fine-tuned open LLMs with **LoRA / QLoRA** under limited GPU memory
 - 🛡️ LLM reliability: hallucination mitigation, confidence scoring, output validation
 
-<hr/>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0%3A7F1D1D,50%3AEA580C,100%3AFBBF24&height=4" width="100%"/></p>
 
 ## 🚀 Career Journey
 
@@ -286,7 +286,7 @@ flowchart LR
     class D n;
 ```
 
-<hr/>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0%3A7F1D1D,50%3AEA580C,100%3AFBBF24&height=4" width="100%"/></p>
 
 ## 📊 GitHub Analytics
 
@@ -296,7 +296,7 @@ flowchart LR
 
 </div>
 
-<hr/>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0%3A7F1D1D,50%3AEA580C,100%3AFBBF24&height=4" width="100%"/></p>
 
 ## 🧩 LeetCode Stats
 
@@ -307,7 +307,7 @@ flowchart LR
 
 </div>
 
-<hr/>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0%3A7F1D1D,50%3AEA580C,100%3AFBBF24&height=4" width="100%"/></p>
 
 ## 🤝 Let's Connect
 
@@ -331,4 +331,4 @@ flowchart LR
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&customColorList=0%3A7F1D1D%2C50%3AEA580C%2C100%3AFBBF24&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&customColorList=0%3A7F1D1D,50%3AEA580C,100%3AFBBF24&height=120&section=footer&animation=twinkling" width="100%"/>
