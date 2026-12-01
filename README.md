@@ -30,11 +30,27 @@
 - 🛠️ Build and maintain the hardware and software environment the client uses to run and validate AI models
 - 🤝 Built a **Streamlit + Pydantic + LangGraph** workflow that turns a company name into a structured AI partnership profile (internal knowledge first, web search as fallback)
 
-## Core toolkit
+## Language stack
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=aswathh&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F68318325%3Fu%3Dc801bcc78eb0ce59faccc3b1ab7dc532027c03dd%26v%3D4" alt="aswathh stack visual" />
+  <img src="https://img.shields.io/badge/Python-Primary-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1a1a" alt="Python" />
+  <img src="https://img.shields.io/badge/Jupyter-Experiments-F37626?style=for-the-badge&logo=jupyter&logoColor=white&labelColor=1a1a1a" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/PowerShell-Automation-5391FE?style=for-the-badge&logo=powershell&logoColor=white&labelColor=1a1a1a" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Cypher-Graph%20Queries-008CC1?style=for-the-badge&logo=neo4j&logoColor=white&labelColor=1a1a1a" alt="Cypher" />
+  <img src="https://img.shields.io/badge/Bash-Linux%20%2F%20WSL-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=1a1a1a" alt="Bash" />
 </p>
+
+| Language | Where I use it | Focus |
+| --- | --- | --- |
+| **Python** | OpenVINO / NNCF optimization, benchmarking, RAG, LangGraph agents, MCP servers, FastAPI, Streamlit | `██████████` 90% |
+| **Jupyter Notebook** | Model experiments, evaluation, RAG and ML prototyping | `█████░░░░░` 50% |
+| **PowerShell** | Enterprise app packaging and deployment (PSADT, Intune, SCCM) | `████░░░░░░` 40% |
+| **Cypher** | Neo4j graph queries for GraphRAG | `███░░░░░░░` 30% |
+| **Bash** | Linux / WSL environments, vLLM and OpenVINO setups | `███░░░░░░░` 30% |
+
+<sub>Focus bars reflect where my day-to-day skill and project effort go, not raw lines of code.</sub>
+
+## Core toolkit
 
 - **Optimization and inference:** OpenVINO, vLLM, NNCF, INT8 quantization, ONNX, benchmarking
 - **GenAI and agents:** LangChain (LCEL), LangGraph, LlamaIndex, CrewAI, MCP (FastMCP), RAG, GraphRAG, LLM-as-a-Judge
@@ -42,6 +58,7 @@
 - **Data and vector stores:** FAISS, ChromaDB, Pinecone, Neo4j, Pandas, NumPy
 - **Backend and MLOps:** FastAPI, Streamlit, Docker, Kubernetes, MLflow, DVC, GitHub Actions
 - **Cloud:** AWS Bedrock, SageMaker, n8n
+- **Enterprise packaging (background):** PSADT, Intune, SCCM, InstallShield, Advanced Installer
 
 ## Selected work
 
